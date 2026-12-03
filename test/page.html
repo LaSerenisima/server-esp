@@ -1,0 +1,44 @@
+<!DOCTYPE html><html>
+<head>
+    <meta charset = "UTF-8">
+    <title>PANEL DE CONTROL DE MÁQUINA</title>
+    <meta http-equiv="refresh" content="_TIM_">
+    <style>
+        h1{
+            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font: size 36px bold;
+            justify-self: center;
+        }
+
+        .button{
+            width:110px;
+            height:40px;
+            font-weight: bold;
+            border-width: 2px;
+            border-radius:15px;
+        }
+
+        .panel_estado{
+            background-color:_FONDO_;
+            justify-self: center;
+        }
+
+    </style>
+</head>
+<body style="background-color:lightgrey; justify-self: center;">
+
+    <h1>PANEL DE CONTROL DE MÁQUINA</h1>
+
+    <a href="/detener"><button class="button" style="background-color:orange;">DETENER</button></a>
+    <a href="/normal"><button class="button" style="background-color:green";>NORMAL</button></a>
+    <a href="/falla"><button class="button" style="background-color:red";>FALLA</button></a>
+    <a href="/reinicio"><button class="button" style="background-color:yellow";>REINICIO</button></a>
+
+    <div class="panel_estado">
+        ESTADO ACTUAL: _STAT_
+    </div>
+    <div style="justify-self: center;">
+        REINICIO EN: _TEMP_
+    </div>
+</body>
+</html>

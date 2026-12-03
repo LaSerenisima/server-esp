@@ -2,7 +2,7 @@
 #include <WiFi.h>
 #include <WebServer.h>
 
-const char* ssid = "FIBRA-WIFI6-8572";
+const char* ssid = "FIBRA-WIFI6-8572_EXT";
 const char* password = "2846121600";
 
 WebServer server(80);
